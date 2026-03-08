@@ -1,0 +1,10 @@
+# 🚀 CreadoresLatam - MercadoPago Integration
+fastapi>=0.109.0
+uvicorn>=0.27.0
+sqlalchemy>=2.0.0
+python-multipart>=0.0.6
+pydantic>=2.5.3
+aiofiles>=23.0.0
+
+# 💳 MercadoPago SDK (para cobrar en LATAM)
+# pip install mercadopago-python  # Instalar solo cuando necesites producción real
